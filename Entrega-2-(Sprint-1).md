@@ -1,4 +1,4 @@
-### Esquema Plan De Negocios
+# Esquema Plan De Negocios
 
 ## Resumen Ejecutivo
 
