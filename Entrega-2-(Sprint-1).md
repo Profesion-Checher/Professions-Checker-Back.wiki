@@ -30,13 +30,3 @@
 
 ## Implementación
 ## Riesgos y Contingencias
-## Estrategia de Marketing y Ventas
-
-- **Plan de Marketing:**
-- **Ventas y Distribución:**
-- **Estrategia de Precios:**
-
-## Finanzas
-
-- **Proyecciones Financieras:**
-- **Necesidades de Financiamiento:**
