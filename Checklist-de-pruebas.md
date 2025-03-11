@@ -1,0 +1,7 @@
+-	¿Las excepciones están correctamente manejadas e indicadas en la unidad de código revisado? Mensajes de fallo breves y significativos
+-	Comentarios del código, identificar y marcar dónde faltan
+-	Uso adecuado de indentación
+-	Esquema adecuado y consistente para nombrar variables, funciones, programas
+-	Organización adecuada de archivos y carpetas
+-	¿Hay código asociado a cada historia de usuario? Genera una tabla donde se mapee la historia de usuario y su código asociado. 
+-	Indicar por cada fragmento de código con qué datos se hizo la prueba unitaria.
