@@ -17,7 +17,9 @@ Estudiantes, profesionales en tecnología y empresas que buscan conocer las tend
 - **Competencia:**
 Existen plataformas que ofrecen estudios de mercado laboral, pero nuestra propuesta se diferencia por el uso de IA para un análisis automatizado.
 - **Objetivos a Corto y Largo Plazo:**
+
 Corto Plazo: Desarrollar un prototipo funcional y validar con usuarios iniciales.
+
 Largo Plazo: Expandir la plataforma con nuevas funciones y asociaciones con empresas tecnológicas.
 
 ## Descripción del Negocio
