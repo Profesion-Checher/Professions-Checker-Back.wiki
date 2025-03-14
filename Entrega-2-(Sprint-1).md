@@ -127,7 +127,17 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 
 - Costos legales y administrativos
 
-# Prototipo
-## 
+# Prototipo (Adelanto)
+## Visualizacion
+![image](https://github.com/user-attachments/assets/5c00e60b-f5bc-4c0d-a212-b9a7e7eaecda)
+
+- Los datos que se presentan se reciben desde el backend, debemos hacer con respecto a la visualizacion de datos
+## Conexion con BackEnd
+![image](https://github.com/user-attachments/assets/f2ff3083-0fa1-4507-bdba-1a59b78cbbd7)
+- Se logran apreciar las peticiones que realiza el front y como este le responde
+## IA
+![image](https://github.com/user-attachments/assets/65aa3abe-c6af-445d-b264-cbbc9881aa2e)
+- Esta es la forma en la que la IA muestra los datos, pero debemos tener en cuenta que estos aun no se estan utilizando, debemos ademas añadir que estamos utilizando un modelo de regresión de XgBoost
+
 
 
