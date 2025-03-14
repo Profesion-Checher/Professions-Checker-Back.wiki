@@ -129,7 +129,8 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 
 # Prototipo (Adelanto)
 ## Visualizacion
-![image](https://github.com/user-attachments/assets/5c00e60b-f5bc-4c0d-a212-b9a7e7eaecda)
+![image](https://github.com/user-attachments/assets/e0b23a19-7981-46a9-a3fb-2ca8a73671c6)
+![image](https://github.com/user-attachments/assets/f0c89055-c880-40ca-b12e-39f2a6cd1b87)
 
 - Los datos que se presentan se reciben desde el backend, debemos hacer con respecto a la visualizacion de datos
 ## Conexion con BackEnd
