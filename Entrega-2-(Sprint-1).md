@@ -1,6 +1,3 @@
-# Checklist de pruebas
-
-
 # Esquema Plan De Negocios
 
 ## Resumen Ejecutivo
@@ -139,6 +136,8 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 ## IA
 ![image](https://github.com/user-attachments/assets/65aa3abe-c6af-445d-b264-cbbc9881aa2e)
 - Esta es la forma en la que la IA muestra los datos, pero debemos tener en cuenta que estos aun no se estan utilizando, debemos ademas añadir que estamos utilizando un modelo de regresión de XgBoost
+
+#Checklist de calidad de software
 
 
 
