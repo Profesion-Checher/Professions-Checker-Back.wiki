@@ -149,36 +149,29 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 | Actualización IA/reportes | 3                        |
 | Total                   | 8                        |
 
-- **Proyecciones Financieras:**
-- Ingresos Iniciales: Se generarán a través de suscripciones mensuales para usuarios individuales, licencias corporativas y paquetes de análisis personalizados para instituciones educativas y empresas.
+### Primer año de operación
 
-- Suscripción individual: $20 USD/mes
+**Productos y Servicios**
 
-- Licencia empresarial: $500 USD/mes (hasta 50 usuarios)
+| Producto o Servicio                         | Valor por unidad o cliente (USD) |
+|--------------------------------------------|----------------------------------|
+| Suscripción individual                     | 20                               |
+| Licencia empresarial (hasta 50 usuarios)   | 500                              |
+| Reporte personalizado                      | 1,000                            |
 
-- Análisis personalizado: $1000 USD por informe detallado
+**Proyección de Operación Anual**
 
-- Costos Iniciales:
-
-- Desarrollo de la plataforma: $15,000 USD (incluye infraestructura, personal de desarrollo y adquisición de datos)
-
-- Marketing y adquisición de usuarios: $5,000 USD
-
-- Costos operativos (hosting, mantenimiento): $2,000 USD/anuales
-
-- Proyección de Crecimiento:
-
-- Primer año: 200 suscriptores individuales, 5 licencias empresariales, 10 análisis personalizados.
-
-- Segundo año: 500 suscriptores individuales, 15 licencias empresariales, 25 análisis personalizados.
-
-- **Necesidades de Financiamiento**
-- Para el desarrollo y lanzamiento de la plataforma se requiere una inversión inicial de $22,000 USD. Esta financiación se destinará a:
-
-- Desarrollo tecnológico (infraestructura y personal)
-
-- Estrategia de marketing y captación de usuarios
-
-- Optimización de algoritmos de IA
-
-- Costos legales y administrativos
+| Mes | Clientes | Ingresos (USD) | Egresos (USD) | Total (USD) |
+|-----|----------|----------------|----------------|-------------|
+| 1   | 20       | 2,000          | 2,500          | -500        |
+| 2   | 30       | 3,000          | 2,500          | 500         |
+| 3   | 40       | 4,000          | 2,700          | 1,300       |
+| 4   | 50       | 5,000          | 2,900          | 2,100       |
+| 5   | 60       | 6,000          | 3,000          | 3,000       |
+| 6   | 70       | 7,000          | 3,200          | 3,800       |
+| 7   | 80       | 8,000          | 3,500          | 4,500       |
+| 8   | 90       | 9,000          | 3,500          | 5,500       |
+| 9   | 100      | 10,000         | 3,700          | 6,300       |
+| 10  | 110      | 11,000         | 4,000          | 7,000       |
+| 11  | 120      | 12,000         | 4,200          | 7,800       |
+| 12  | 130      | 13,000         | 4,500          | 8,500       |
