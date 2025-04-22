@@ -110,7 +110,8 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 - **Costos de Marketing (incluidos en Finanzas):**
   - Campaña digital y redes: $3,000 USD  
   - Eventos y alianzas: $1,000 USD  
-  - Contenido y diseño: $1,000 USD  
+  - Contenido y diseño: $1,000 USD 
+  - Total: $5,000 USD 
 
 ## Finanzas
 
