@@ -179,3 +179,11 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 
 (SI = Suscripciones Individuales, LE = Licencias Empresariales, AP = Análisis Personalizados)
 
+### Balance y Punto de Equilibrio
+
+- **Ingresos Totales Año 1:** $41,100 USD  
+- **Egresos Totales Año 1:** $18,613 USD  
+- **Utilidad Bruta Estimada Año 1:** $22,487 USD  
+
+**Punto de equilibrio:** Alrededor del **cuarto mes**, cuando los ingresos superan consistentemente los egresos.
+
