@@ -113,6 +113,23 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
   - Contenido y diseño: $1,000 USD  
 
 ## Finanzas
+
+### Presupuesto Pre-Operación
+
+| RUBROS                                                 | FUENTES                         | TOTAL (USD) |
+|--------------------------------------------------------|----------------------------------|-------------|
+|                                                        | Propio (equipo) | Otras fuentes (Inversión ángel) |             |
+| PERSONAL                                               | 5,000             | 2,000                            | 7,000       |
+| EQUIPOS                                                | 1,500             | 500                              | 2,000       |
+| SOFTWARE                                               | 1,000             | 1,000                            | 2,000       |
+| MATERIALES                                             | 300               | 200                              | 500         |
+| SALIDAS DE CAMPO                                       | -                 | 500                              | 500         |
+| MATERIAL BIBLIOGRÁFICO                                 | 100               | 100                              | 200         |
+| PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE         | 200               | 300                              | 500         |
+| SERVICIOS TÉCNICOS                                     | 2,000             | 2,000                            | 4,000       |
+| VIAJES                                                 | -                 | 1,000                            | 1,000       |
+| **TOTAL**                                              | **10,100**        | **7,600**                        | **17,700**  |
+
 - **Proyecciones Financieras:**
 - Ingresos Iniciales: Se generarán a través de suscripciones mensuales para usuarios individuales, licencias corporativas y paquetes de análisis personalizados para instituciones educativas y empresas.
 
