@@ -87,6 +87,27 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 2. Competencia con grandes plataformas: Diferenciación mediante IA y análisis en tiempo real.
 3. Aceptación del mercado: Estrategia de validación con usuarios y alianzas con instituciones educativas y tecnológicas.
 
+
+## Estrategia de Marketing y Ventas
+
+- **Estrategias de Lanzamiento:**
+  - Campaña en redes sociales (LinkedIn, Instagram, TikTok).
+  - Webinars con universidades y comunidades tech.
+  - Influencers en tecnología y educación.
+  - Programa de referidos con recompensas para usuarios.
+
+- **Alianzas Estratégicas:**
+  - Convenios con universidades, centros de formación y empresas del sector.
+
+- **Presencia Digital:**
+  - SEO y blog informativo.
+  - Publicidad digital dirigida a perfiles tecnológicos.
+
+- **Costos de Marketing (incluidos en Finanzas):**
+  - Campaña digital y redes: $3,000 USD  
+  - Eventos y alianzas: $1,000 USD  
+  - Contenido y diseño: $1,000 USD  
+
 ## Finanzas
 - **Proyecciones Financieras:**
 - Ingresos Iniciales: Se generarán a través de suscripciones mensuales para usuarios individuales, licencias corporativas y paquetes de análisis personalizados para instituciones educativas y empresas.
