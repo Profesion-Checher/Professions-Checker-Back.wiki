@@ -4,6 +4,10 @@
 
 Desarrollaremos una plataforma basada en inteligencia artificial (IA) para analizar la oferta y demanda de especializaciones dentro de la industria tecnológica. La IA recopilará datos de diversas fuentes para ofrecer un análisis preciso sobre las especializaciones más solicitadas, mejor remuneradas y en crecimiento.
 - **Fundadores/Equipo de Gestión:**
+  - Marcela Londoño
+  - Miguel Angel Diaz
+  - Jose Miguel Burgos
+  - Jeronimo Velasquez
 - **Productos/Servicios:**
 1. Plataforma web con análisis a partir de datos recopilados del mercado laboral en tecnología.
 2. Reportes personalizados sobre demanda laboral, salarios y tendencias emergentes.
