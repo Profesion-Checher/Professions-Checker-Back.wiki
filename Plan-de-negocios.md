@@ -130,6 +130,17 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 | VIAJES                                                 | -                 | 1,000                            | 1,000       |
 | **TOTAL**                                              | **10,100**        | **7,600**                        | **17,700**  |
 
+### Presupuesto de la Operación
+
+#### Costos Fijos (mensuales)
+
+| Rubro                  | Valor mensual (USD) |
+|------------------------|---------------------|
+| Personal               | 1,500               |
+| Hosting y servicios    | 200                 |
+| Mantenimiento software | 300                 |
+| Total                  | 2,000               |
+
 - **Proyecciones Financieras:**
 - Ingresos Iniciales: Se generarán a través de suscripciones mensuales para usuarios individuales, licencias corporativas y paquetes de análisis personalizados para instituciones educativas y empresas.
 
