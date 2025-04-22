@@ -78,6 +78,7 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 - Plataforma basada en IA que analiza datos del mercado laboral en tecnología y proporciona reportes personalizados.
 - **Propuesta de Valor:**
 - Automatización del análisis de tendencias laborales en tecnología, con informes detallados y recomendaciones adaptadas a cada usuario.
+
 ## **Ciclo de Vida del Producto:**
 1. Desarrollo y validación del prototipo.
 2. Lanzamiento con funcionalidades básicas.
@@ -86,6 +87,7 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 
 ## Implementación
 - El desarrollo inicial se centrará en la recolección y análisis de datos, seguido por pruebas con usuarios. Posteriormente, se optimizará la IA y se ampliará la cobertura geográfica y sectorial.
+
 ## Riesgos y Contingencias
 1. Precisión de los datos: Implementación de algoritmos avanzados para reducir errores.
 2. Competencia con grandes plataformas: Diferenciación mediante IA y análisis en tiempo real.
@@ -117,19 +119,18 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 
 ### Presupuesto Pre-Operación
 
-| RUBROS                                                 | FUENTES                         | TOTAL (USD) |
-|--------------------------------------------------------|----------------------------------|-------------|
-|                                                        | Propio (equipo) | Otras fuentes (Inversión ángel) |             |
-| PERSONAL                                               | 5,000             | 2,000                            | 7,000       |
-| EQUIPOS                                                | 1,500             | 500                              | 2,000       |
-| SOFTWARE                                               | 1,000             | 1,000                            | 2,000       |
-| MATERIALES                                             | 300               | 200                              | 500         |
-| SALIDAS DE CAMPO                                       | -                 | 500                              | 500         |
-| MATERIAL BIBLIOGRÁFICO                                 | 100               | 100                              | 200         |
-| PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE         | 200               | 300                              | 500         |
-| SERVICIOS TÉCNICOS                                     | 2,000             | 2,000                            | 4,000       |
-| VIAJES                                                 | -                 | 1,000                            | 1,000       |
-| **TOTAL**                                              | **10,100**        | **7,600**                        | **17,700**  |
+| RUBROS                            | Propio (equipo emprendedor) | Inversión ángel (Otras fuentes) | TOTAL    |
+|----------------------------------|------------------------------|----------------------------------|----------|
+| PERSONAL                         | $2,000                       | $4,000                           | $6,000   |
+| EQUIPOS                          | $500                         | $500                             | $1,000   |
+| SOFTWARE                         | $1,000                       | $1,000                           | $2,000   |
+| MATERIALES                       | $200                         | $300                             | $500     |
+| SALIDAS DE CAMPO                 | $0                           | $0                               | $0       |
+| MATERIAL BIBLIOGRÁFICO           | $200                         | $300                             | $500     |
+| PUBLICACIONES / REGISTRO         | $0                           | $1,000                           | $1,000   |
+| SERVICIOS TÉCNICOS               | $500                         | $1,500                           | $2,000   |
+| VIAJES                           | $300                         | $700                             | $1,000   |
+| **TOTAL**                        | **$4,700**                   | **$9,300**                       | **$14,000** |
 
 ### Presupuesto de la Operación
 
@@ -144,13 +145,19 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 
 #### Costos Variables
 
-| Rubro                   | Valor por cliente (USD) |
-|-------------------------|--------------------------|
-| Soporte y análisis      | 5                        |
-| Actualización IA/reportes | 3                        |
-| Total                   | 8                        |
+| Rubro                      | Valor por unidad o cliente |
+|---------------------------|----------------------------|
+| Soporte personalizado     | $5                         |
+| Generación de informe     | $20                        |
+| Consumo de IA / API       | $10                        |
 
-### Primer año de operación
+### Producto o Servicio y Precio por Unidad
+
+| Producto o Servicio            | Precio por unidad |
+|--------------------------------|-------------------|
+| Suscripción individual mensual | $20 USD           |
+| Licencia empresarial mensual   | $500 USD          |
+| Análisis personalizado         | $1000 USD         |
 
 **Productos y Servicios**
 
@@ -160,30 +167,25 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 | Licencia empresarial (hasta 50 usuarios)   | 500                              |
 | Reporte personalizado                      | 1,000                            |
 
+### Primer año de operación
+
 **Proyección de Operación Anual**
 
-| Mes | Clientes | Ingresos | Egresos | Total |
-|-----|----------|----------|---------|-------|
-| 1   | 10 SI / 1 LE / 1 AP | $1,700 | $1,337 | $363 |
-| 2   | 15 SI / 1 LE / 1 AP | $1,800 | $1,352 | $448 |
-| 3   | 20 SI / 2 LE / 1 AP | $2,400 | $1,434 | $966 |
-| 4   | 25 SI / 2 LE / 1 AP | $2,500 | $1,449 | $1,051 |
-| 5   | 30 SI / 2 LE / 1 AP | $2,600 | $1,464 | $1,136 |
-| 6   | 40 SI / 3 LE / 1 AP | $3,400 | $1,561 | $1,839 |
-| 7   | 50 SI / 3 LE / 1 AP | $3,600 | $1,576 | $2,024 |
-| 8   | 60 SI / 3 LE / 1 AP | $3,800 | $1,591 | $2,209 |
-| 9   | 70 SI / 4 LE / 1 AP | $4,400 | $1,688 | $2,712 |
-| 10  | 80 SI / 4 LE / 1 AP | $4,600 | $1,703 | $2,897 |
-| 11  | 90 SI / 4 LE / 1 AP | $4,800 | $1,718 | $3,082 |
-| 12  | 100 SI / 5 LE / 1 AP | $5,500 | $1,820 | $3,680 |
-
-(SI = Suscripciones Individuales, LE = Licencias Empresariales, AP = Análisis Personalizados)
+| Mes | Clientes Estimados | Ingresos (USD) | Egresos (USD) | Total (USD) |
+|-----|---------------------|----------------|----------------|--------------|
+| 1   | 30                  | $2,100         | $3,000         | -$900        |
+| 2   | 40                  | $2,800         | $3,000         | -$200        |
+| 3   | 60                  | $4,200         | $3,000         | $1,200       |
+| 4   | 80                  | $5,600         | $3,200         | $2,400       |
+| 5   | 100                 | $7,000         | $3,200         | $3,800       |
+| 6   | 120                 | $8,400         | $3,200         | $5,200       |
+| 7   | 140                 | $9,800         | $3,400         | $6,400       |
+| 8   | 160                 | $11,200        | $3,400         | $7,800       |
+| 9   | 180                 | $12,600        | $3,400         | $9,200       |
+| 10  | 200                 | $14,000        | $3,600         | $10,400      |
+| 11  | 220                 | $15,400        | $3,600         | $11,800      |
+| 12  | 240                 | $16,800        | $3,600         | $13,200      |
 
 ### Balance y Punto de Equilibrio
 
-- **Ingresos Totales Año 1:** $41,100 USD  
-- **Egresos Totales Año 1:** $18,613 USD  
-- **Utilidad Bruta Estimada Año 1:** $22,487 USD  
-
-**Punto de equilibrio:** Alrededor del **cuarto mes**, cuando los ingresos superan consistentemente los egresos.
 
