@@ -141,6 +141,14 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 | Mantenimiento software | 300                 |
 | Total                  | 2,000               |
 
+#### Costos Variables
+
+| Rubro                   | Valor por cliente (USD) |
+|-------------------------|--------------------------|
+| Soporte y análisis      | 5                        |
+| Actualización IA/reportes | 3                        |
+| Total                   | 8                        |
+
 - **Proyecciones Financieras:**
 - Ingresos Iniciales: Se generarán a través de suscripciones mensuales para usuarios individuales, licencias corporativas y paquetes de análisis personalizados para instituciones educativas y empresas.
 
