@@ -187,5 +187,6 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 | 12  | 240                 | $16,800        | $3,600         | $13,200      |
 
 ### Balance y Punto de Equilibrio
+<img width="1470" alt="Captura de pantalla 2025-04-27 a la(s) 3 12 55 p m" src="https://github.com/user-attachments/assets/bedaac38-7505-430f-8c13-7c6e955d1140" />
 
 
