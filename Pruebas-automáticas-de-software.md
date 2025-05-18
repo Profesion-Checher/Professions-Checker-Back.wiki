@@ -55,3 +55,14 @@ Desde la raíz del proyecto Django:
 
 ```bash
 python manage.py test professions
+python manage.py test professions
+Found 3 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+.{}
+..
+----------------------------------------------------------------------
+Ran 3 tests in 0.046s
+
+OK
+Destroying test database for alias 'default'...
