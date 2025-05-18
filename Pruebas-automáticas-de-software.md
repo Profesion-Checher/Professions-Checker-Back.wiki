@@ -55,7 +55,7 @@ Desde la raíz del proyecto Django:
 
 ```bash
 python manage.py test professions
-´´´
+```
 
 ```bash
 Found 3 test(s).
