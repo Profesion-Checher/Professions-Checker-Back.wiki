@@ -56,7 +56,7 @@ Desde la raíz del proyecto Django:
 ```bash
 python manage.py test professions
 ```
-
+Resultados:
 ```bash
 Found 3 test(s).
 Creating test database for alias 'default'...
