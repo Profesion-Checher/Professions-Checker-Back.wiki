@@ -4,7 +4,7 @@ A continuación se presentan las respuestas recopiladas durante las pruebas de u
 
 ---
 
-## 👤 Usuario 1
+## Usuario 1
 
 - **¿Qué factores crees que influyen en el salario de un ingeniero recién egresado?**  
   Universidad donde estudió, experiencia laboral, tecnologías que domina, ubicación, área de especialización.
@@ -32,7 +32,7 @@ A continuación se presentan las respuestas recopiladas durante las pruebas de u
 
 ---
 
-## 👤 Usuario 2
+## Usuario 2
 
 - **¿Qué factores crees que influyen en el salario de un ingeniero recién egresado?**  
   Nivel de estudios, ubicación, certificaciones técnicas, años de experiencia, área deseada.
@@ -60,7 +60,7 @@ A continuación se presentan las respuestas recopiladas durante las pruebas de u
 
 ---
 
-## 👤 Usuario 3
+## Usuario 3
 
 - **¿Qué factores crees que influyen en el salario de un ingeniero recién egresado?**  
   Tipo de carrera, lugar donde vive, herramientas tecnológicas, idiomas, aspiraciones profesionales.
@@ -88,7 +88,7 @@ A continuación se presentan las respuestas recopiladas durante las pruebas de u
 
 ---
 
-## 👤 Usuario 4
+## Usuario 4
 
 - **¿Qué factores crees que influyen en el salario de un ingeniero recién egresado?**  
   Carrera universitaria, cargo deseado, ciudad, herramientas de programación, nivel de inglés.
@@ -116,7 +116,7 @@ A continuación se presentan las respuestas recopiladas durante las pruebas de u
 
 ---
 
-### 👤 Usuario 5
+### Usuario 5
 - **R/** Universidad donde se graduó, habilidades técnicas, idiomas dominados, adaptabilidad, cargo al que aplica.  
 - **R/** No  
 - **R/** Sí fue clara, no fue creíble.  
