@@ -139,4 +139,4 @@ A continuación se presentan las respuestas recopiladas durante las pruebas de u
 
 ---
 
-> Todos los usuarios lograron completar las tareas sin errores, comprendieron los gráficos, identificaron fácilmente las ramas profesionales deseadas y navegaron la aplicación sin dificultades. La plataforma cumple con los objetivos de usabilidad definidos para esta iteración.
+> Todos los usuarios lograron completar las tareas sin errores, comprendieron los gráficos, aunque no todos identificaron las ramas profesionales deseadas, si navegaron la aplicación sin dificultades. La plataforma cumple con los objetivos de usabilidad definidos.
