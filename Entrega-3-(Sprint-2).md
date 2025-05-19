@@ -1,4 +1,4 @@
-# Prueba de Usabilidad – **Professions Checker**
+# Protocolo prueba de Usabilidad – **Professions Checker**
 
 ## Objetivo Principal
 
