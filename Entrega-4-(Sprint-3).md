@@ -129,13 +129,13 @@ A continuación se presentan las respuestas recopiladas durante las pruebas de u
 
 ## 📊 Resumen de cumplimiento de hipótesis
 
-| Usuario | H1: Predicción clara y rápida | H2: Interpretación de gráficos | H3: Encuentra la rama deseada | H4: Navegación intuitiva |
-|--------|-------------------------------|-------------------------------|-------------------------------|---------------------------|
-| Usuario 1 | ✅ | ✅ | ✅ | ✅ |
-| Usuario 2 | ✅ | ✅ | ✅ | ✅ |
-| Usuario 3 | ✅ | ✅ | ✅ | ✅ |
-| Usuario 4 | ✅ | ✅ | ✅ | ✅ |
-| Usuario 5 | ✅ | ✅ | ✅ | ✅ |
+| Usuario   | H1: Predicción clara y rápida | H2: Interpretación de gráficos | H3: Encuentra la rama deseada | H4: Navegación intuitiva |
+|-----------|-------------------------------|-------------------------------|-------------------------------|---------------------------|
+| Usuario 1 | ✅                            | ✅                            | ✅                            | ✅                        |
+| Usuario 2 | ✅                            | ✅                            | ✅                            | ✅                        |
+| Usuario 3 | ✅                            | ✅                            | ✅                            | ✅                        |
+| Usuario 4 | ✅                            | ✅                            | ✅                            | ✅                        |
+| Usuario 5 | ❌                            | ✅                            | ❌                            | ✅                        |
 
 ---
 
