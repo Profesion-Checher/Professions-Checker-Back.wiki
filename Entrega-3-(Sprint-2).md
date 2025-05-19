@@ -1,4 +1,4 @@
-# Protocolo Prueba de usabilidad
+# Prueba de usabilidad
 
 ## Objetivo Principal
 
