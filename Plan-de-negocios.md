@@ -189,6 +189,8 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 ### Balance y Punto de Equilibrio
 <img width="1470" alt="Captura de pantalla 2025-04-27 a la(s) 3 12 55 p m" src="https://github.com/user-attachments/assets/bedaac38-7505-430f-8c13-7c6e955d1140" />
 
+---
+
 ## Riesgos y Contingencias
 
 | **Riesgo Potencial** | **Impacto** | **Probabilidad** | **Estrategia de Contingencia** |
