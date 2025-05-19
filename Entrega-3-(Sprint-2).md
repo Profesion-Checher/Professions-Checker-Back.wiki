@@ -1,3 +1,5 @@
+# Protocolo Prueba de usabilidad
+
 ## Objetivo Principal
 
 Evaluar la usabilidad de la plataforma web de predicción salarial basada en IA para carreras afines a la ingeniería de sistemas.  
