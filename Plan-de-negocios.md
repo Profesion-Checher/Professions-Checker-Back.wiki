@@ -189,4 +189,26 @@ La creciente demanda de profesionales en el sector tecnológico y la incertidumb
 ### Balance y Punto de Equilibrio
 <img width="1470" alt="Captura de pantalla 2025-04-27 a la(s) 3 12 55 p m" src="https://github.com/user-attachments/assets/bedaac38-7505-430f-8c13-7c6e955d1140" />
 
+## Riesgos y Contingencias
+
+| **Riesgo Potencial** | **Impacto** | **Probabilidad** | **Estrategia de Contingencia** |
+|----------------------|-------------|------------------|----------------------------------|
+| **Baja calidad o sesgo en los datos recopilados** | Alto | Media | Validación cruzada de fuentes y entrenamiento continuo del modelo con datasets diversos y auditados. |
+| **Dificultad para diferenciarse frente a plataformas consolidadas (Glassdoor, LinkedIn)** | Alto | Media | Enfocar el valor en predicciones personalizadas y asociaciones con instituciones educativas. |
+| **Baja adopción por parte de usuarios** | Medio | Media | Estrategia de validación temprana con usuarios objetivo, mejora iterativa y campañas de concienciación. |
+| **Limitaciones técnicas en el desarrollo de la IA** | Medio | Baja | Fases piloto controladas, desarrollo modular y asesoría técnica externa si es necesario. |
+| **Problemas de escalabilidad en infraestructura** | Medio | Baja | Uso de servicios en la nube escalables desde la etapa inicial y pruebas de carga. |
+| **Restricciones legales y de privacidad con datos de usuarios** | Alto | Media | Implementación de políticas de privacidad claras, consentimiento informado y cumplimiento de regulaciones como GDPR. |
+
+---
+
+## Conclusión - Viabilidad del Proyecto
+
+La propuesta de **Professions Checker** es viable tanto técnica como comercialmente. Existe una necesidad clara y creciente de herramientas que ayuden a estudiantes y profesionales a tomar decisiones basadas en datos dentro del sector tecnológico. La solución combina el análisis de tendencias con predicción salarial personalizada mediante IA, una diferenciación importante frente a la competencia existente.
+
+Los costos iniciales están justificados por el desarrollo tecnológico y las estrategias de posicionamiento, y las proyecciones financieras muestran que el proyecto alcanza el punto de equilibrio en el **cuarto mes** de operación. Esto, sumado al enfoque en un nicho específico y alianzas estratégicas con universidades, fortalece la sostenibilidad a largo plazo.
+
+En conclusión, **Professions Checker** tiene el potencial de posicionarse como una herramienta clave para la orientación profesional en tecnología en Latinoamérica, con posibilidades claras de escalamiento y crecimiento sostenido.
+
+
 
