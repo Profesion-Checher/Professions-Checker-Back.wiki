@@ -16,8 +16,8 @@ La sesión se realizará de manera virtual, usando sus computadoras accediendo a
 
 ## Logística de la Prueba
 
-- **Lugar:** Laboratorio de informática EAFIT, bloque 19.  
-- **Fecha:** Jueves 25 de abril de 2024.  
+- **Lugar:** Reunión virtual
+- **Fecha:** Domingo 19 de mayo de 2025. 
 - **Hora:** Inicio de preparación 2:00 p.m., prueba con usuarios a las 2:30 p.m.  
 
 **Personas:**
@@ -63,7 +63,7 @@ La sesión se realizará de manera virtual, usando sus computadoras accediendo a
 - ¿Has usado antes alguna herramienta de predicción salarial?
 
 **● Tarea #1:**  
-Simula ser un estudiante de ingeniería y genera una predicción salarial para el año 2029 en la ciudad de Medellín, con expectativa de trabajar en el sector backend.
+Simula ser un estudiante de ingeniería y genera una predicción salarial para el año 2029, con expectativa de trabajar en Data Scientist.
 
 **● Preguntas posteriores:**
 - ¿La predicción fue clara y creíble?
