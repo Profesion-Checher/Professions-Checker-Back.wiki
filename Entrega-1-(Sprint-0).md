@@ -109,8 +109,9 @@ El sistema está diseñado para ser utilizado por diferentes grupos de usuarios:
 
 ## Sección 2. Determinación de necesidades
 
-### SESIÓN #1 — FECHA: 07/02/25
-
+### SESIÓN #1 — FECHA: 07/02/
+![WhatsApp Image 2025-02-07 at 10 52 03](https://github.com/user-attachments/assets/eace1507-7159-4f66-8328-58f1d794e892)
+25
 - **Técnica usada:** Búsqueda de casos de uso, lluvia de ideas.
 - **Conflictos Presentados:** Falta de enfoque en la problemática.
 - **Tema tratado:** Buscar enfoque objetivo y herramientas útiles.
