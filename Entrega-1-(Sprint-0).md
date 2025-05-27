@@ -140,7 +140,7 @@ El sistema está diseñado para ser utilizado por diferentes grupos de usuarios:
 ## Sección 3: User Story Mapping y backlog de producto
 
 ### 3.1 Story mapping
-
+![User Story Map (Basic)](https://github.com/user-attachments/assets/7b37227c-812f-463e-8d22-8b3620a3bb4b)
 - **Enlace:** [Anexo 1 - Miro](https://miro.com/welcomeonboard/QXFkNEVUS3hRc3M0Y2F5aDEvTDZmMCtnU09LajhZQnI4N1k3SVRsN3dGb0JCL01ybkVoaldNc2h1a3VxUDQzNGtEV2k1Tk1mYkFsMk9wa1h5aDBIdDg4d2h0MVhuODJGNmpFYmljMVBQajRraU1waVJtOUlmNVpHNzl1bkQrakl0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=665303902898)
 
 ---
