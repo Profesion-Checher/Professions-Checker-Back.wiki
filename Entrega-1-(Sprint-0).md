@@ -1,9 +1,3 @@
-# Universidad EAFIT  
-**Departamento de Informática y Sistemas**  
-**Proyecto integrador 2**  
-
----
-
 # Proyecto: Professions Checker  
 **Versión 1.0**
 
