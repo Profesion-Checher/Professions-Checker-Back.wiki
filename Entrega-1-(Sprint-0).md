@@ -1,14 +1,173 @@
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3b336d5d-7fff-e143-6255-b0a3be8e006f"><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sección 1. Generalidades del proyecto</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -18.1pt;" aria-level="2"><p dir="ltr" style="line-height:1.2;text-align: justify;margin-top:6pt;margin-bottom:3pt;" role="presentation"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Descripción del problema y su solución (software)</span></p></li></ol><p dir="ltr" style="line-height:1.2;text-align: justify;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Se requiere una herramienta para analizar la oferta y la demanda de las distintas carreras y especializaciones dentro de las profesiones afines con la tecnología. Actualmente, los estudiantes y profesionales enfrentan dificultades para identificar qué campos dentro del desarrollo tecnológico tienen mayor demanda en el mercado, cuáles ofrecen mejores salarios y qué tendencias emergentes están moldeando la industria.</span></p><p dir="ltr" style="line-height:1.2;text-align: justify;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Para abordar este problema, se propone el desarrollo de un programa basado en inteligencia artificial (IA) que recopile y analice información de diversas fuentes, como bases de datos y sitios web. Esta herramienta permitirá generar un análisis preciso del estado actual del mercado laboral, brindando a los usuarios datos relevantes sobre las especializaciones más solicitadas, mejor remuneradas y en crecimiento.</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;" start="2"><li dir="ltr" style="list-style-type:decimal;font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -18.1pt;" aria-level="2"><p dir="ltr" style="line-height:1.2;text-align: justify;margin-top:6pt;margin-bottom:3pt;" role="presentation"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Personas y roles del proyecto</span></p></li></ol><br /><div dir="ltr" style="margin-left:30.6pt;" align="left">
-Persona | Contacto | Rol
--- | -- | --
-José Miguel Burgos Cuartas | 301241 89 81 / | Scrum Master
-Miguel Ángel Díaz Valencia | 3044939765 / madiazv1@eafit.edu.co | Arquitecto
-Marcela Londoño León | 3041065984 / mlondonol@eafit.edu.co | Tester
-Jerónimo Velasquez Escobar | 3122970274 / jvelasquee@eafit.edu.co | Desarrollador
-Mateo Rios |   | Cliente/ Product Owner
+# Universidad EAFIT  
+**Departamento de Informática y Sistemas**  
+**Proyecto integrador 2**  
 
-</div><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:0pt;margin-bottom:6pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">2.2 Exploración de antecedentes y aplicaciones similares&nbsp;</span></p><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:0pt;margin-bottom:6pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">En la búsqueda de información de aplicaciones o páginas web relacionadas con nuestro proyecto, logramos identificar que la mayoría de estas son blogs que relatan las diferentes opciones que los futuros estudiantes tienen, infiriendo nos damos cuenta que estas aplicaciones se basan en recopilar datos y en base a estos, dar recomendaciones de los mismos.</span></p><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:0pt;margin-bottom:6pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Por otro lado también encontramos que hay distintas páginas web que se basan en formularios donde el usuario ingresa/contesta distintas preguntas o datos, estos son recopilados por la aplicación y en base a los mismos muestra las distintas rutas de aprendizaje que el usuario podrá tomar, la mayoría de estas páginas están centradas en la elección de carreras universitarias.</span></p><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:0pt;margin-bottom:6pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Por último encontramos que hay aplicaciones que se enfocan en encontrar la universidad del usuario basado en la elección de una carrera universitaria.</span></p><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:0pt;margin-bottom:6pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Dicho esto seleccionamos 3 aplicaciones o páginas web que trabajan de la manera anteriormente explicada.</span></p><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:0pt;margin-bottom:6pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">BLOG</span></p><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.2;text-align: justify;margin-top:0pt;margin-bottom:6pt;" role="presentation"><a href="https://universidadesyprofesiones.com/actualidad/las-10-carreras-con-mayor-demanda-en-el-mercado-laboral" style="text-decoration:none;"><span style="font-size:11pt;font-family:Cambria,serif;color:#1155cc;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">https://universidadesyprofesiones.com/actualidad/las-10-carreras-con-mayor-demanda-en-el-mercado-laboral</span></a></p></li></ul><p dir="ltr" style="line-height:1.2;margin-left: 36pt;text-align: center;margin-top:0pt;margin-bottom:6pt;"><span style="font-size:12pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="border:none;display:inline-block;overflow:hidden;width:468px;height:251px;"><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXfDC_c7KWiUbUOWLfYLbBjNBCI-TYJiEOZcLYX_0gzb55P_m8LITas4NNND77nd94zNsr2_eQhQTiTDP9NNcDcI1YWPFIqN3TtEy6dcFpIoNesQ-jjYTtpDp_f6FAcHB8s19i7wJA?key=gj5ivnViozNvj7aaJJYYtHNj" width="468" height="251" style="margin-left:0px;margin-top:0px;" /></span></span></p><br /><p dir="ltr" style="line-height:1.2;text-align: justify;margin-top:0pt;margin-bottom:6pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">ENCUESTA</span></p><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.2;text-align: justify;margin-top:0pt;margin-bottom:6pt;" role="presentation"><a href="https://logrosperu.com/test-vocacional" style="text-decoration:none;"><span style="font-size:11pt;font-family:Cambria,serif;color:#1155cc;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">https://logrosperu.com/test-vocacional</span></a></p></li></ul><p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:6pt;"><span style="font-size:12pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="border:none;display:inline-block;overflow:hidden;width:497px;height:350px;"><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdGmca97fiJP7a10rHVJljdfAB7AFA1ankDwY9jzLgIHQ9gposuSxTwR2-IY0hEXJ2fG2Wj9l6IvlDgtaZZIK-qL1E7_VmNMCdS5w-yl4LAkB634fVCeJ0NmWZNkEulWOtZ7Kz1?key=gj5ivnViozNvj7aaJJYYtHNj" width="497" height="350" style="margin-left:0px;margin-top:0px;" /></span></span></p><p dir="ltr" style="line-height:1.2;text-align: justify;margin-top:0pt;margin-bottom:6pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">BÚSQUEDA DE UNIVERSIDAD</span></p><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.2;text-align: justify;margin-top:0pt;margin-bottom:6pt;" role="presentation"><a href="https://www.emagister.com/blog/titulaciones/bachillerato/estudiar-despues-bachillerato/" style="text-decoration:none;"><span style="font-size:11pt;font-family:Cambria,serif;color:#1155cc;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">https://www.emagister.com/blog/titulaciones/bachillerato/estudiar-despues-bachillerato/</span></a></p></li></ul><p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:6pt;"><span style="font-size:12pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="border:none;display:inline-block;overflow:hidden;width:624px;height:304px;"><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXc6cv3fu1EmpPWr_EdpWhUZYaevKGASpTDlYMA_W0PdhOpNRSiOPQM0_XYcbcZDaxHBmHHGf5L9im38Uy3Wxg2p8Pz0QAuRwQW4ScP5KNiLqDNRWzTjyl7tk_LhVczFbOChF6-3?key=gj5ivnViozNvj7aaJJYYtHNj" width="624" height="304" style="margin-left:0px;margin-top:0px;" /></span></span></p><br /><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sección 3: User Story Mapping y backlog de producto</span></p><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">3.1 Story mapping</span></p><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: center;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="border:none;display:inline-block;overflow:hidden;width:349px;height:450px;"><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdQcTn8vwetzgNH9Na2K1m_bZSiqhYqFQT_aoYHlS9G93Na83HXm5zY8b6c3J2ZgB_-xZRroty0sMYv371sTZI69-Zicrf9fgbHyJTlmE0Fxv3v1SMyOGk80jTJvEG5NG5B2F6BdA?key=gj5ivnViozNvj7aaJJYYtHNj" width="349" height="450" style="margin-left:0px;margin-top:0px;" /></span></span></p><h3 dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -36.1pt;text-align: center;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 36.1pt;"><span style="font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Anexo 1. Story mapping</span></h3><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:0pt;margin-bottom:6pt;padding:0pt 0pt 0pt 0.1pt;"><a href="https://miro.com/welcomeonboard/QXFkNEVUS3hRc3M0Y2F5aDEvTDZmMCtnU09LajhZQnI4N1k3SVRsN3dGb0JCL01ybkVoaldNc2h1a3VxUDQzNGtEV2k1Tk1mYkFsMk9wa1h5aDBIdDg4d2h0MVhuODJGNmpFYmljMVBQajRraU1waVJtOUlmNVpHNzl1bkQrakl0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=665303902898" style="text-decoration:none;"><span style="font-size:12pt;font-family:Cambria,serif;color:#1155cc;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">https://miro.com/welcomeonboard/QXFkNEVUS3hRc3M0Y2F5aDEvTDZmMCtnU09LajhZQnI4N1k3SVRsN3dGb0JCL01ybkVoaldNc2h1a3VxUDQzNGtEV2k1Tk1mYkFsMk9wa1h5aDBIdDg4d2h0MVhuODJGNmpFYmljMVBQajRraU1waVJtOUlmNVpHNzl1bkQrakl0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=665303902898</span></a></p><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">3.2 Backlog de producto</span></p><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:0pt;margin-bottom:6pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="border:none;display:inline-block;overflow:hidden;width:624px;height:325px;"><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdWumuVSYz_DC2dp7a3XyQy1QofEGwfbhYP8iyfBHeqZ2skNaOqAjE0ZvM-o3noP3zHsaD6N3jIDuvEpafjn6JYpp2ralO14OYkZ9leQ4Y-ebVk5MK3m5UMHBZpWDEf-T3xRpQZjw?key=gj5ivnViozNvj7aaJJYYtHNj" width="624" height="325" style="margin-left:0px;margin-top:0px;" /></span></span></p><h3 dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -36.1pt;text-align: center;margin-top:6pt;margin-bottom:6pt;padding:0pt 0pt 0pt 36.1pt;"><span style="font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Anexo 2. Backlog</span></h3><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:0pt;margin-bottom:6pt;padding:0pt 0pt 0pt 0.1pt;"><a href="https://github.com/orgs/Profesion-Checher/projects/1/views/1" style="text-decoration:none;"><span style="font-size:11pt;font-family:Cambria,serif;color:#1155cc;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">https://github.com/orgs/Profesion-Checher/projects/1/views/1</span></a></p><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sección 4: Sprint Backlog</span></p><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Para el sprint 1 se tiene descripción y criterio de aceptación en las historias de usuario, además se asignaron la persona que se va a encargar de hacerla, al ingresar al link se puede ver a detalle.</span></p><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><a href="https://github.com/orgs/Profesion-Checher/projects/1/views/1" style="text-decoration:none;"><span style="font-size:11pt;font-family:Cambria,serif;color:#1155cc;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">https://github.com/orgs/Profesion-Checher/projects/1/views/1</span></a></p><br /><br /><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: justify;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Cambria,serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sección 5: Prototipos/ mockups</span></p><br /><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: center;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="border:none;display:inline-block;overflow:hidden;width:551px;height:520px;"><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXenkkTKyNlnvt-SY0hIORQE7hhgUQ_BuIdgQJinSUe9fThg9sAQW8KYVZg0WPsfbEDW5OhLFXygc-153EMl6_4_gwcD_NGWqowPcsj5DE5VAHE_QjrW17Klwpjizf4KRRPwl9oMAQ?key=gj5ivnViozNvj7aaJJYYtHNj" width="551" height="520" style="margin-left:0px;margin-top:0px;" /></span></span></p><h3 dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -36.1pt;text-align: center;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 36.1pt;"><span style="font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Anexo 3. Mockup página de inicio.</span></h3><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: center;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="border:none;display:inline-block;overflow:hidden;width:544px;height:513px;"><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdQIJTpf_kYepUDwOQjh_GKJKCQsiRqmeESQRjwI9z1SWCb18htCMLP64kpB1dB_zITQjDju9-cdFfh2DI6GZobuimQmNOXLI1WTktmtPS2sTLAywb-_YkdQsfqnhns_B1QyeYj-A?key=gj5ivnViozNvj7aaJJYYtHNj" width="544" height="513" style="margin-left:0px;margin-top:0px;" /></span></span></p><h3 dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -36.1pt;text-align: center;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 36.1pt;"><span style="font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Anexo 4. Mockup página de inicio de sesión.</span></h3><p dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -0.1pt;text-align: center;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 0.1pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="border:none;display:inline-block;overflow:hidden;width:519px;height:728px;"><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXeM-U4BrUFfCkpafGudD2lVscCqDrMPvntRaoMAMshKgE7X9Mom_JoVyoBq56GhB3bX2AJauFMBH9Ay99SXNqjVfXm5Ab9Np4UaQL8xxg7mHoDVxb_yJ5HgOQ9r62PcJaO7XevNDw?key=gj5ivnViozNvj7aaJJYYtHNj" width="519" height="728" style="margin-left:0px;margin-top:0px;" /></span></span></p><h3 dir="ltr" style="line-height:1.2;margin-left: -0.1pt;text-indent: -36.1pt;text-align: center;margin-top:6pt;margin-bottom:3pt;padding:0pt 0pt 0pt 36.1pt;"><span style="font-size:10pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Anexo 5. Mockup página de ver salarios.</span></h3><br /></b><!--EndFragment-->
-</body>
-</html>
+---
+
+# Proyecto: Professions Checker  
+**Versión 1.0**
+
+---
+
+## Tabla de Contenidos
+
+- [Sección 1. Generalidades del proyecto](#sección-1-generalidades-del-proyecto)
+  - [1.1 Descripción del problema y su solución (software)](#11-descripción-del-problema-y-su-solución-software)
+  - [1.2 Personas y roles del proyecto](#12-personas-y-roles-del-proyecto)
+  - [1.3 Público objetivo y contexto](#13-público-objetivo-y-contexto)
+  - [1.4 Descripción del proceso de interacción](#14-descripción-del-proceso-de-interacción)
+  - [1.5 Glosario de términos](#15-glosario-de-términos)
+- [Sección 2. Determinación de necesidades](#sección-2-determinación-de-necesidades)
+- [Sección 3. User Story Mapping y backlog de producto](#sección-3-user-story-mapping-y-backlog-de-producto)
+  - [3.1 Story mapping](#31-story-mapping)
+  - [3.2 Backlog de producto](#32-backlog-de-producto)
+- [Sección 4. Sprint Backlog](#sección-4-sprint-backlog)
+- [Sección 5. Prototipos iniciales](#sección-5-prototipos-iniciales)
+
+### Tablas de contenido para Anexos y Elementos Gráficos
+
+- Anexo 1. Story mapping  
+- Anexo 2. Backlog  
+- Anexo 3. Mockup página de inicio  
+- Anexo 4. Mockup página de inicio de sesión  
+- Anexo 5. Mockup página de ver salarios  
+
+---
+
+## Sección 1. Generalidades del proyecto
+
+### 1.1 Descripción del problema y su solución (software)
+
+Se requiere una herramienta para analizar la oferta y la demanda de las distintas carreras y especializaciones dentro de las profesiones afines con la tecnología.  
+Actualmente, los estudiantes y profesionales enfrentan dificultades para identificar qué campos dentro del desarrollo tecnológico tienen mayor demanda en el mercado, cuáles ofrecen mejores salarios y qué tendencias emergentes están moldeando la industria.
+
+Para abordar este problema, se propone el desarrollo de un programa basado en inteligencia artificial (IA) que recopile y analice información de diversas fuentes, como bases de datos y sitios web.  
+Esta herramienta permitirá generar un análisis preciso del estado actual del mercado laboral, brindando a los usuarios datos relevantes sobre las especializaciones más solicitadas, mejor remuneradas y en crecimiento.
+
+---
+
+### 1.2 Personas y roles del proyecto
+
+| Persona                    | Contacto                                   | Rol               |
+|---------------------------|--------------------------------------------|-------------------|
+| José Miguel Burgos Cuartas | 3012418981 / jmburgoc@eafit.edu.co         | Scrum Master      |
+| Miguel Ángel Díaz Valencia | 3044939765 / madiazv1@eafit.edu.co         | Arquitecto        |
+| Marcela Londoño León       | 3041065984 / mlondonol@eafit.edu.co        | Tester            |
+| Jerónimo Velásquez Escobar | 3122970274 / jvelasquee@eafit.edu.co       | Desarrollador     |
+| Mateo Rios                 | mriosqu@eafit.edu.co                       | Cliente/Product Owner |
+
+---
+
+### 1.3 Público objetivo y contexto
+
+El sistema está diseñado para ser utilizado por diferentes grupos de usuarios:
+
+- **Estudiantes de carreras afines a la tecnología**
+  - Consultan información sobre carreras más demandadas.
+  - Analizan tendencias sobre especializaciones mejor remuneradas.
+  - Usan el sistema para tomar decisiones académicas.
+
+- **Profesionales en tecnología y recién graduados**
+  - Buscan redirigir su carrera hacia áreas con mayor demanda.
+  - Comparan salarios y oportunidades.
+  - Identifican tecnologías emergentes.
+
+- **Empresas y reclutadores**
+  - Acceden a estadísticas sobre disponibilidad de profesionales.
+  - Evalúan escasez de talento.
+  - Comparan tendencias salariales.
+
+---
+
+### 1.4 Descripción del proceso de interacción
+
+#### Usuario (No administrador)
+
+1. **Ingreso a la página:** accede y explora las opciones disponibles.
+2. **Exploración de carreras:**
+   - Puede seleccionar "No sé qué estudiar".
+   - El sistema muestra programas recomendados.
+   - Consulta universidades y puede iniciar postulación.
+3. **Búsqueda de maestrías o especializaciones:**
+   - Accede a "Maestrías" o "Especialidades".
+   - Visualiza opciones destacadas y universidades que las ofrecen.
+
+#### Administrador
+
+- Observa datos recopilados.
+- Accede a gráficas y resultados.
+- Plantea estrategias basadas en datos.
+
+---
+
+### 1.5 Glosario de Términos
+
+- **Inteligencia Artificial:** Conjunto de algoritmos para emular capacidades humanas.
+- **Oferta:** Cantidad de personas que ofrecen su trabajo.
+- **Demanda:** Cantidad de trabajadores buscados por empresas.
+- **Tecnología:** Conocimientos y técnicas aplicadas a la solución de problemas.
+- **Tendencia:** Inclinación hacia fines determinados.
+- **Mercado laboral:** Punto de encuentro entre oferta y demanda de empleo.
+- **Salario:** Remuneración económica por servicios prestados.
+- **Industria:** Actividades económicas de producción y distribución.
+
+---
+
+## Sección 2. Determinación de necesidades
+
+### SESIÓN #1 — FECHA: 07/02/25
+
+- **Técnica usada:** Búsqueda de casos de uso, lluvia de ideas.
+- **Conflictos Presentados:** Falta de enfoque en la problemática.
+- **Tema tratado:** Buscar enfoque objetivo y herramientas útiles.
+- **Implicados:**  
+  - Mateo Rios  
+  - José Miguel Burgos Cuartas  
+  - Miguel Ángel Díaz Valencia  
+  - Marcela Londoño León  
+  - Jerónimo Velásquez Escobar
+
+---
+
+### 2.2 Exploración de antecedentes y aplicaciones similares
+
+- **Observaciones:**
+  - Muchas aplicaciones son blogs con recomendaciones basadas en datos.
+  - Otras usan formularios para crear rutas personalizadas.
+  - Algunas se enfocan en sugerir universidades.
+
+- **Ejemplos:**
+  - BLOG: [Las 10 carreras con mayor demanda](https://universidadesyprofesiones.com/actualidad/las-10-carreras-con-mayor-demanda-en-el-mercado-laboral)
+  - ENCUESTA: [Test vocacional](https://logrosperu.com/test-vocacional)
+  - UNIVERSIDAD: [Estudiar después del bachillerato](https://www.emagister.com/blog/titulaciones/bachillerato/estudiar-despues-bachillerato/)
+
+---
+
+## Sección 3: User Story Mapping y backlog de producto
+
+### 3.1 Story mapping
+
+- **Enlace:** [Anexo 1 - Miro](https://miro.com/welcomeonboard/QXFkNEVUS3hRc3M0Y2F5aDEvTDZmMCtnU09LajhZQnI4N1k3SVRsN3dGb0JCL01ybkVoaldNc2h1a3VxUDQzNGtEV2k1Tk1mYkFsMk9wa1h5aDBIdDg4d2h0MVhuODJGNmpFYmljMVBQajRraU1waVJtOUlmNVpHNzl1bkQrakl0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=665303902898)
+
+---
+
+### 3.2 Backlog de producto
+
+- **Enlace:** [Anexo 2 - GitHub Projects](https://github.com/orgs/Profesion-Checher/projects/1/views/1)
+
+---
+
+## Sección 4: Sprint Backlog
+
+Para el sprint 1 se tiene descripción, criterios de aceptación e integrantes asignados.  
+Más detalles en el siguiente enlace:
+
+- [Sprint Backlog - GitHub Projects](https://github.com/orgs/Profesion-Checher/projects/1/views/1)
+
+---
+
+## Sección 5: Prototipos/Mockups
+
+- Anexo 3. Mockup página de inicio.
+- Anexo 4. Mockup página de inicio de sesión.
+- Anexo 5. Mockup página de ver salarios.
