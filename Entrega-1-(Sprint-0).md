@@ -162,6 +162,12 @@ Más detalles en el siguiente enlace:
 
 ## Sección 5: Prototipos/Mockups
 
+<img width="551" alt="Captura de pantalla 2025-05-27 a la(s) 5 56 40 p m" src="https://github.com/user-attachments/assets/e5a9b65e-9ffc-4c6d-bac1-0fbd4dbb4510" />
 - Anexo 3. Mockup página de inicio.
+
+<img width="546" alt="Captura de pantalla 2025-05-27 a la(s) 5 58 47 p m" src="https://github.com/user-attachments/assets/c2172b31-c85b-4cdf-aaa3-7680008a86dd" />
 - Anexo 4. Mockup página de inicio de sesión.
+
+<img width="468" alt="Captura de pantalla 2025-05-27 a la(s) 5 59 09 p m" src="https://github.com/user-attachments/assets/e2387b6b-2b9f-487d-893c-20bf7b744013" />
+
 - Anexo 5. Mockup página de ver salarios.
