@@ -140,3 +140,7 @@ A continuación se presentan las respuestas recopiladas durante las pruebas de u
 ---
 
 > Todos los usuarios lograron completar las tareas sin errores, comprendieron los gráficos, aunque no todos identificaron las ramas profesionales deseadas, si navegaron la aplicación sin dificultades. La plataforma cumple con los objetivos de usabilidad definidos.
+
+---
+# Evidencia reunión
+![WhatsApp Image 2025-05-20 at 15 05 32](https://github.com/user-attachments/assets/dfe25ce1-149d-4778-8662-64f6de5bde84)
