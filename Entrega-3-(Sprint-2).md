@@ -110,3 +110,7 @@ Analiza la predicción salarial a 5 años de un recién egresado de ingeniería 
 
 **● Criterio de evaluación:**
 - Todos los usuarios logran realizar las tareas con las indicaciones dadas y sin conflictos por falta de entendimiento del uso de la página web.
+
+---
+# Evidencia reunión
+![WhatsApp Image 2025-03-18 at 12 58 27](https://github.com/user-attachments/assets/6969e459-bc3c-4ee8-be6f-40dc52c6ef8c)
