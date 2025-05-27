@@ -147,6 +147,8 @@ El sistema está diseñado para ser utilizado por diferentes grupos de usuarios:
 
 ### 3.2 Backlog de producto
 
+<img width="499" alt="Captura de pantalla 2025-05-27 a la(s) 6 01 15 p m" src="https://github.com/user-attachments/assets/e24bf91d-16d8-4a34-85db-e8dc34b3a323" />
+
 - **Enlace:** [Anexo 2 - GitHub Projects](https://github.com/orgs/Profesion-Checher/projects/1/views/1)
 
 ---
