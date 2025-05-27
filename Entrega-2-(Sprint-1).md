@@ -11,5 +11,12 @@
 ![image](https://github.com/user-attachments/assets/65aa3abe-c6af-445d-b264-cbbc9881aa2e)
 - Esta es la forma en la que la IA muestra los datos, pero debemos tener en cuenta que estos aun no se estan utilizando, debemos ademas añadir que estamos utilizando un modelo de regresión de XgBoost
 
+---
+
+# Evidencias
+![WhatsApp Image 2025-02-27 at 08 07 00](https://github.com/user-attachments/assets/0c5fbfdc-595a-40bb-8537-41a06dae6113)
+
+
+
 
 
